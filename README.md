@@ -1,17 +1,14 @@
-# Hi, I’m Archit Singh
+![Archit Singh · Personal projects · Java, React, Python](./profile-banner.svg)
 
-I’m a final-year Computer Science student at SRM Institute of Science and Technology. I build Java backends and React interfaces, and I use Python for projects involving search and machine learning.
+I’m a final-year CS student at SRM IST. I like building the backend first, then giving it an interface so I can see whether it actually works the way I imagined.
 
-## Selected projects
+### Start here
 
-| Project | What I built |
-| --- | --- |
-| [Food Delivery App](https://github.com/ArchitSingh05/food-delivery-app) | A full-stack food-ordering app with separate backend and frontend modules. |
-| [Notes API](https://github.com/ArchitSingh05/notes-app) | A Spring Boot and PostgreSQL REST API with request validation, Spring Data JPA, and centralized error handling. |
-| [Cricket Score Predictor](https://github.com/ArchitSingh05/cricket-score-predictor) | A Python project that combines cricket datasets and trains a random forest regressor to predict scores. |
+**[Food Delivery App ↗](https://github.com/ArchitSingh05/food-delivery-app)**  
+A full-stack food-ordering project. Start here if you want to see the backend and frontend together.
 
-## Tools I use
+**[Notes API ↗](https://github.com/ArchitSingh05/notes-app)**  
+A smaller Spring Boot project where the details are easier to see: how a request is validated, how a note is saved in PostgreSQL, and what the API sends back when something goes wrong.
 
-- **Backend:** Java, Spring Boot, REST APIs, Spring Data JPA
-- **Frontend:** JavaScript, React
-- **Data and deployment:** Python, PostgreSQL, Docker, Google Cloud Run
+**[Cricket Score Predictor ↗](https://github.com/ArchitSingh05/cricket-score-predictor)**  
+A Python experiment that combines cricket datasets and trains a random forest to predict scores. The repo includes the data-merge and training scripts, not just the result.
