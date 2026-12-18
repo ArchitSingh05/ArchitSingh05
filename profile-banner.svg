@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+<title id="title">Archit Singh</title><desc id="desc">A warm, graph-paper inspired header with a diagram connecting an interface, an API, and a database.</desc>
+<defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#27655c" stroke-opacity=".11"/></pattern></defs>
+<rect x="1" y="1" width="1198" height="308" rx="25" fill="#f7f2e7" stroke="#9d9d84" stroke-width="2"/>
+<path d="M720 1h454a25 25 0 0 1 25 25v258a25 25 0 0 1-25 25H720Z" fill="url(#grid)"/>
+<path d="M720 37v236" stroke="#b9bdac" stroke-dasharray="3 8"/>
+<g font-family="ui-monospace, 'Courier New', monospace"><text x="61" y="72" font-size="23" letter-spacing="3" fill="#27655c">PERSONAL PROJECTS</text><text x="64" y="258" font-size="21" letter-spacing="1.5" fill="#27655c">JAVA / REACT / PYTHON</text></g>
+<text x="57" y="176" font-family="Georgia, serif" font-weight="bold" font-size="85" fill="#152e29">Archit Singh</text>
+<path d="M64 208h88" stroke="#c95031" stroke-width="5" stroke-linecap="round"/>
+<path d="M770 174h53l39-67h66l37 97h72l51-87h51" fill="none" stroke="#27655c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#f7f2e7" stroke="#27655c" stroke-width="3"><circle cx="770" cy="174" r="8"/><circle cx="894" cy="107" r="11"/><circle cx="1001" cy="204" r="11"/><circle cx="1139" cy="117" r="8"/></g><circle cx="894" cy="107" r="5" fill="#c95031"/>
+<g font-family="ui-monospace, 'Courier New', monospace" font-size="20" fill="#152e29"><text x="865" y="78">API</text><text x="973" y="249">DATA</text><text x="1089" y="85">UI</text></g>
+</svg>
