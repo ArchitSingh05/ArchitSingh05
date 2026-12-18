@@ -1,4 +1,4 @@
-![A rain-soaked city alley lit by a single cyan light](./cyberpunk-profile-banner.png)
+![A futuristic waterfront skyline with cyan lights reflected across the bay](./cyberpunk-skyline.png)
 
 ## Hi, I’m Archit.
 
