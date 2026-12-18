@@ -1,20 +1,19 @@
-![Archit Singh · Personal projects · Java, React, Python](./profile-banner.svg)
+![After Class: Archit Singh’s build log. A manga panel of a student coding at night, with a city outside the window.](./profile-banner.svg)
 
-I’m Archit, a final-year CS student at SRM IST. I got tired of digging through class PDFs before tests, so I built StudyRAG. I also like building the less glamorous stuff that makes an app work: the API behind an order, the database behind a note, and the code that handles a bad request.
+I’m Archit, a final-year CS student at SRM IST. This is **After Class**, a build log for the things I make outside lectures: Java APIs, study tools, and the occasional Python experiment.
 
-### 01 / Things I built
+### Chapter 01 / The PDF pile
 
-**[Food Delivery App ↗](https://github.com/ArchitSingh05/food-delivery-app)**  
-Ordering food looks like a few clicks. I wanted to build what happens behind those clicks, from the web interface to the backend that handles the order.
+**StudyRAG** started because I got tired of digging through class notes before tests. It looks up passages from my PDFs before answering, and says when it hasn’t found enough to go on.
 
-**StudyRAG**  
-Started with a stack of class PDFs and one question: can I get an answer that points back to my notes? It searches for relevant passages before generating an answer and can say when it hasn’t found enough to answer.
+### Chapter 02 / Behind the order button
 
-**[Notes API ↗](https://github.com/ArchitSingh05/notes-app)**  
-A smaller Spring Boot project where the details are easy to see: validate the request, save the note in PostgreSQL, and give useful errors when something goes wrong.
+**[Food Delivery App ↗](https://github.com/ArchitSingh05/food-delivery-app)** — I wanted to build what happens after someone clicks **Order**, from the web interface to the backend that handles the request.
 
-### 02 / On the workbench
+**[Notes API ↗](https://github.com/ArchitSingh05/notes-app)** — A smaller Spring Boot build where you can trace one request from validation to PostgreSQL and see how errors come back to the caller.
 
-**[Cricket Score Predictor ↗](https://github.com/ArchitSingh05/cricket-score-predictor)** — A Python experiment in turning match and ball-by-ball data into a score prediction. The repo has the data-merge script and the random forest training code.
+### Side stories
 
-**On my list:** A graph puzzle where adding one hallway can change who wins.
+**[Cricket Score Predictor ↗](https://github.com/ArchitSingh05/cricket-score-predictor)** — I combined match and ball-by-ball data and trained a random forest to predict scores. Both scripts are in the repo.
+
+**Next idea I’m exploring:** a graph puzzle where adding one hallway can change who wins.
