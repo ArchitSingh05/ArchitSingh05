@@ -1,19 +1,15 @@
-![After Class: Archit Singh’s build log. A manga panel of a student coding at night, with a city outside the window.](./profile-banner.svg)
+![A rain-soaked city alley lit by a single cyan light](./cyberpunk-profile-banner.png)
 
-I’m Archit, a final-year CS student at SRM IST. This is **After Class**, a build log for the things I make outside lectures: Java APIs, study tools, and the occasional Python experiment.
+## Hi, I’m Archit.
 
-### Chapter 01 / The PDF pile
+Final-year CS student at SRM IST. I build Java APIs and tools that make class notes easier to work with.
 
-**StudyRAG** started because I got tired of digging through class notes before tests. It looks up passages from my PDFs before answering, and says when it hasn’t found enough to go on.
+![](./project-divider.svg)
 
-### Chapter 02 / Behind the order button
+### PROJECT INDEX
 
-**[Food Delivery App ↗](https://github.com/ArchitSingh05/food-delivery-app)** — I wanted to build what happens after someone clicks **Order**, from the web interface to the backend that handles the request.
-
-**[Notes API ↗](https://github.com/ArchitSingh05/notes-app)** — A smaller Spring Boot build where you can trace one request from validation to PostgreSQL and see how errors come back to the caller.
-
-### Side stories
-
-**[Cricket Score Predictor ↗](https://github.com/ArchitSingh05/cricket-score-predictor)** — I combined match and ball-by-ball data and trained a random forest to predict scores. Both scripts are in the repo.
-
-**Next idea I’m exploring:** a graph puzzle where adding one hallway can change who wins.
+| Project | What it does |
+| :-- | :-- |
+| **StudyRAG** | Answers questions using passages from my class PDFs. |
+| **[Food Delivery App ↗](https://github.com/ArchitSingh05/food-delivery-app)** | A full-stack project that follows an order from UI to backend. |
+| **[Notes API ↗](https://github.com/ArchitSingh05/notes-app)** | Spring Boot, PostgreSQL, and useful errors when requests fail. |
