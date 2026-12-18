@@ -1,10 +1,8 @@
-![A futuristic waterfront skyline with cyan lights reflected across the bay](./cyberpunk-skyline.png)
-
 ## Hi, I’m Archit.
 
 Final-year CS student at SRM IST. I build Java APIs and tools that make class notes easier to work with.
 
-![](./project-divider.svg)
+---
 
 ### PROJECT INDEX
 
